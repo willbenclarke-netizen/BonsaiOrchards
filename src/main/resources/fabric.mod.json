@@ -8,6 +8,11 @@
 		"Sallinger"
 	],
 	"license": "MIT",
+	"contact": {
+		"homepage": "https://github.com/willbenclarke-netizen/BonsaiOrchards",
+		"sources": "https://github.com/willbenclarke-netizen/BonsaiOrchards",
+		"issues": "https://github.com/willbenclarke-netizen/BonsaiOrchards/issues"
+	},
 	"icon": "assets/bonsai_orchards/icon.png",
 	"environment": "*",
 	"entrypoints": {
