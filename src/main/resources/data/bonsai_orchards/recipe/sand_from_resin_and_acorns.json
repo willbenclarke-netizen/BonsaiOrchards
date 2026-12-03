@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "bonsai_orchards:sand_resin",
+    "A": "bonsai_orchards:sand_acorn"
+  },
+  "pattern": [
+    "RAR",
+    "ARA",
+    "RAR"
+  ],
+  "result": {
+    "id": "minecraft:sand",
+    "count": 2
+  }
+}

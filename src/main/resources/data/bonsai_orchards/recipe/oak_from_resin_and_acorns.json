@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "bonsai_orchards:oak_resin",
+    "A": "bonsai_orchards:oak_acorn"
+  },
+  "pattern": [
+    "RAR",
+    "ARA",
+    "RAR"
+  ],
+  "result": {
+    "id": "minecraft:oak_log",
+    "count": 2
+  }
+}

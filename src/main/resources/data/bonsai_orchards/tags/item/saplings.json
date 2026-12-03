@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:oak_sapling",
+    "bonsai_orchards:dirt_sapling",
+    "bonsai_orchards:gravel_sapling",
+    "bonsai_orchards:sand_sapling",
+    "bonsai_orchards:clay_sapling",
+    "bonsai_orchards:coal_sapling",
+    "bonsai_orchards:iron_sapling",
+    "bonsai_orchards:gold_sapling",
+    "bonsai_orchards:redstone_sapling",
+    "bonsai_orchards:lapis_sapling",
+    "bonsai_orchards:diamond_sapling",
+    "bonsai_orchards:emerald_sapling",
+    "bonsai_orchards:netherrack_sapling",
+    "bonsai_orchards:glowstone_sapling",
+    "bonsai_orchards:quartz_sapling",
+    "bonsai_orchards:obsidian_sapling"
+  ]
+}

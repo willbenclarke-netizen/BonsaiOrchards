@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "ROR",
+    "RRR"
+  ],
+  "key": {
+    "R": "minecraft:gold_ingot",
+    "O": "bonsai_orchards:oak_acorn"
+  },
+  "result": {
+    "id": "bonsai_orchards:gold_acorn",
+    "count": 1
+  }
+}

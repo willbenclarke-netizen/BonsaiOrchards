@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "bonsai_orchards:oak_acorn",
+    "bonsai_orchards:dirt_acorn",
+    "bonsai_orchards:gravel_acorn",
+    "bonsai_orchards:sand_acorn",
+    "bonsai_orchards:clay_acorn",
+    "bonsai_orchards:coal_acorn",
+    "bonsai_orchards:iron_acorn",
+    "bonsai_orchards:gold_acorn",
+    "bonsai_orchards:redstone_acorn",
+    "bonsai_orchards:lapis_acorn",
+    "bonsai_orchards:diamond_acorn",
+    "bonsai_orchards:emerald_acorn",
+    "bonsai_orchards:netherrack_acorn",
+    "bonsai_orchards:glowstone_acorn",
+    "bonsai_orchards:quartz_acorn",
+    "bonsai_orchards:obsidian_acorn"
+  ]
+}

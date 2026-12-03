@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "bonsai_orchards:oak_resin",
+    "bonsai_orchards:dirt_resin",
+    "bonsai_orchards:gravel_resin",
+    "bonsai_orchards:sand_resin",
+    "bonsai_orchards:clay_resin",
+    "bonsai_orchards:coal_resin",
+    "bonsai_orchards:iron_resin",
+    "bonsai_orchards:gold_resin",
+    "bonsai_orchards:redstone_resin",
+    "bonsai_orchards:lapis_resin",
+    "bonsai_orchards:diamond_resin",
+    "bonsai_orchards:emerald_resin",
+    "bonsai_orchards:netherrack_resin",
+    "bonsai_orchards:glowstone_resin",
+    "bonsai_orchards:quartz_resin",
+    "bonsai_orchards:obsidian_resin"
+  ]
+}

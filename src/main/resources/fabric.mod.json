@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "bonsai_orchards",
+	"version": "${version}",
+	"name": "Bonsai Orchards",
+	"description": "Grow trees, minerals and vanilla wood in bonsai pots. Pots produce resin, acorns, logs and more, with soils, drop tables and trees configurable through JSON files.",
+	"authors": [
+		"Sallinger"
+	],
+	"license": "MIT",
+	"icon": "assets/bonsai_orchards/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.bonsaiorchards.BonsaiOrchardsMod"
+		],
+		"client": [
+			"com.bonsaiorchards.client.BonsaiOrchardsClient",
+			"com.bonsaiorchards.client.BonsaiTooltips"
+		],
+		"jei_mod_plugin": [
+			"com.bonsaiorchards.jei.BonsaiJeiPlugin"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"jei": "*"
+	}
+}

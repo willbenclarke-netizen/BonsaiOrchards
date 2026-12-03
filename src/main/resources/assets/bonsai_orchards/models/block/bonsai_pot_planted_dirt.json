@@ -1,0 +1,6 @@
+{
+  "parent": "bonsai_orchards:block/bonsai_pot_planted_base",
+  "textures": {
+    "cross": "bonsai_orchards:block/sapling_dirt"
+  }
+}

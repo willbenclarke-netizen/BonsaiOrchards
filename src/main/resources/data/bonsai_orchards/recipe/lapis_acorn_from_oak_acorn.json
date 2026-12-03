@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "ROR",
+    "RRR"
+  ],
+  "key": {
+    "R": "minecraft:lapis_lazuli",
+    "O": "bonsai_orchards:oak_acorn"
+  },
+  "result": {
+    "id": "bonsai_orchards:lapis_acorn",
+    "count": 1
+  }
+}

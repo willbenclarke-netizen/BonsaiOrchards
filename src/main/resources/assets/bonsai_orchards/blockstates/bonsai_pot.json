@@ -1,0 +1,97 @@
+{
+  "variants": {
+    "has_sapling=false,has_soil=false": {
+      "model": "bonsai_orchards:block/bonsai_pot"
+    },
+    "has_sapling=false,has_soil=true": {
+      "model": "bonsai_orchards:block/bonsai_pot_soil"
+    },
+    "has_sapling=true,tree=0": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_oak"
+    },
+    "has_sapling=true,tree=1": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_dirt"
+    },
+    "has_sapling=true,tree=2": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_gravel"
+    },
+    "has_sapling=true,tree=3": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_sand"
+    },
+    "has_sapling=true,tree=4": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_clay"
+    },
+    "has_sapling=true,tree=5": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_coal"
+    },
+    "has_sapling=true,tree=6": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_iron"
+    },
+    "has_sapling=true,tree=7": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_gold"
+    },
+    "has_sapling=true,tree=8": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_redstone"
+    },
+    "has_sapling=true,tree=9": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_lapis"
+    },
+    "has_sapling=true,tree=10": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_diamond"
+    },
+    "has_sapling=true,tree=11": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_emerald"
+    },
+    "has_sapling=true,tree=12": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_netherrack"
+    },
+    "has_sapling=true,tree=13": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_glowstone"
+    },
+    "has_sapling=true,tree=14": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_quartz"
+    },
+    "has_sapling=true,tree=15": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_obsidian"
+    },
+    "has_sapling=true,tree=16": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_spruce"
+    },
+    "has_sapling=true,tree=17": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_birch"
+    },
+    "has_sapling=true,tree=18": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_jungle"
+    },
+    "has_sapling=true,tree=19": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_acacia"
+    },
+    "has_sapling=true,tree=20": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_dark_oak"
+    },
+    "has_sapling=true,tree=21": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_pale_oak"
+    },
+    "has_sapling=true,tree=22": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_cherry"
+    },
+    "has_sapling=true,tree=23": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_mangrove"
+    },
+    "has_sapling=true,tree=24": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_azalea"
+    },
+    "has_sapling=true,tree=25": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_flowering_azalea"
+    },
+    "has_sapling=true,tree=26": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_crimson_fungus"
+    },
+    "has_sapling=true,tree=27": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_warped_fungus"
+    },
+    "has_sapling=true,tree=28": {
+      "model": "bonsai_orchards:block/bonsai_pot_planted_poplar"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bonsai_orchards:item/obsidian_acorn"
+  }
+}

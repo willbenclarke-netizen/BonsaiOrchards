@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ASA",
+    "AAA"
+  ],
+  "key": {
+    "A": "bonsai_orchards:glowstone_acorn",
+    "S": "bonsai_orchards:netherrack_sapling"
+  },
+  "result": {
+    "id": "bonsai_orchards:glowstone_sapling",
+    "count": 1
+  }
+}

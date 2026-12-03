@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "ROR",
+    "RRR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "O": "bonsai_orchards:oak_acorn"
+  },
+  "result": {
+    "id": "bonsai_orchards:redstone_acorn",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ASA",
+    "AAA"
+  ],
+  "key": {
+    "A": "bonsai_orchards:netherrack_acorn",
+    "S": "bonsai_orchards:emerald_sapling"
+  },
+  "result": {
+    "id": "bonsai_orchards:netherrack_sapling",
+    "count": 1
+  }
+}

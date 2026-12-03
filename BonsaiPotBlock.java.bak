@@ -1,0 +1,121 @@
+package com.bonsaiorchards;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.BaseEntityBlock;
+import net.minecraft.world.level.block.EntityBlock;
+import net.minecraft.world.level.block.RenderShape;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.Shapes;
+import net.minecraft.world.phys.shapes.VoxelShape;
+import org.jetbrains.annotations.Nullable;
+
+public class BonsaiPotBlock extends BaseEntityBlock implements EntityBlock {
+    private static final VoxelShape SHAPE = Shapes.box(0.25, 0.0, 0.25, 0.75, 0.4, 0.75);
+
+    public BonsaiPotBlock(Properties properties) {
+        super(properties);
+    }
+
+    @Override
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return SHAPE;
+    }
+
+    @Override
+    public RenderShape getRenderShape(BlockState state) {
+        return RenderShape.MODEL;
+    }
+
+    @Nullable
+    @Override
+    public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
+        return new BonsaiPotBlockEntity(pos, state);
+    }
+
+    @Override
+    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
+        if (level.isClientSide()) {
+            return InteractionResult.SUCCESS;
+        }
+
+        BlockEntity be = level.getBlockEntity(pos);
+        if (be instanceof BonsaiPotBlockEntity potBe) {
+            ItemStack heldItem = player.getMainHandItem();
+            var inv = potBe.getInventory();
+
+            if (inv.get(0).isEmpty() && isSoilItem(heldItem)) {
+                inv.set(0, heldItem.split(1));
+                potBe.setChanged();
+                level.sendBlockUpdated(pos, state, state, 3);
+                return InteractionResult.SUCCESS;
+            } else if (!inv.get(0).isEmpty() && inv.get(1).isEmpty() && isSaplingItem(heldItem)) {
+                inv.set(1, heldItem.split(1));
+                potBe.setChanged();
+                level.sendBlockUpdated(pos, state, state, 3);
+                return InteractionResult.SUCCESS;
+            } else if (heldItem.isEmpty()) {
+                if (!inv.get(1).isEmpty()) {
+                    player.setItemInHand(InteractionHand.MAIN_HAND, inv.get(1).copy());
+                    inv.set(1, ItemStack.EMPTY);
+                    potBe.setChanged();
+                    level.sendBlockUpdated(pos, state, state, 3);
+                    return InteractionResult.SUCCESS;
+                } else if (!inv.get(0).isEmpty()) {
+                    player.setItemInHand(InteractionHand.MAIN_HAND, inv.get(0).copy());
+                    inv.set(0, ItemStack.EMPTY);
+                    potBe.setChanged();
+                    level.sendBlockUpdated(pos, state, state, 3);
+                    return InteractionResult.SUCCESS;
+                }
+            }
+        }
+
+        return InteractionResult.PASS;
+    }
+
+    private boolean isSoilItem(ItemStack stack) {
+        Item item = stack.getItem();
+        return item == Items.DIRT || item == Items.SAND || item == Items.GRAVEL || item == Items.CLAY;
+    }
+
+    private boolean isSaplingItem(ItemStack stack) {
+        Item item = stack.getItem();
+        return item == BonsaiOrchardsMod.OAK_SAPLING ||
+               item == BonsaiOrchardsMod.DIRT_SAPLING ||
+               item == BonsaiOrchardsMod.GRAVEL_SAPLING ||
+               item == BonsaiOrchardsMod.SAND_SAPLING ||
+               item == BonsaiOrchardsMod.CLAY_SAPLING ||
+               item == BonsaiOrchardsMod.COAL_SAPLING ||
+               item == BonsaiOrchardsMod.IRON_SAPLING ||
+               item == BonsaiOrchardsMod.GOLD_SAPLING ||
+               item == BonsaiOrchardsMod.REDSTONE_SAPLING ||
+               item == BonsaiOrchardsMod.LAPIS_SAPLING ||
+               item == BonsaiOrchardsMod.DIAMOND_SAPLING ||
+               item == BonsaiOrchardsMod.EMERALD_SAPLING ||
+               item == BonsaiOrchardsMod.NETHERRACK_SAPLING ||
+               item == BonsaiOrchardsMod.GLOWSTONE_SAPLING ||
+               item == BonsaiOrchardsMod.QUARTZ_SAPLING ||
+               item == BonsaiOrchardsMod.OBSIDIAN_SAPLING;
+    }
+
+    @Nullable
+    @Override
+    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
+        return BaseEntityBlock.createTickerHelper(type, BonsaiOrchardsMod.BONSAI_POT_BE, (level1, pos, state1, blockEntity) -> blockEntity.tick(level1, pos, state1, blockEntity));
+    }
+}

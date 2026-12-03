@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ASA",
+    "AAA"
+  ],
+  "key": {
+    "A": "bonsai_orchards:clay_acorn",
+    "S": "bonsai_orchards:sand_sapling"
+  },
+  "result": {
+    "id": "bonsai_orchards:clay_sapling",
+    "count": 1
+  }
+}
